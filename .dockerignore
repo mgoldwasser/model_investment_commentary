@@ -1,0 +1,13 @@
+.git
+.gitignore
+.claude
+CLAUDE.md
+README.md
+__pycache__
+*.pyc
+*.pyo
+.env
+.env.*
+.venv
+venv
+.DS_Store
